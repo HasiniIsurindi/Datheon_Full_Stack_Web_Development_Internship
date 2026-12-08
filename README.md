@@ -12,6 +12,10 @@ This repository contains my completed tasks and project submissions for the Dath
 
 ### Task 1 – Personal Developer Portfolio
 
+## Live Portfolio
+
+[View My Portfolio](https://hasini-portfolio-datheon.vercel.app/) https://hasini-portfolio-datheon.vercel.app/
+
 - Developed a responsive personal developer portfolio.
 - Technologies: HTML, CSS, JavaScript.
 - Includes personal introduction, projects, skills, and contact information.
