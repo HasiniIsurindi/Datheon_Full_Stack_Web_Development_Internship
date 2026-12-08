@@ -10,7 +10,9 @@ This repository contains my completed tasks and project submissions for the Dath
 
 ## Tasks
 
+---
 ### Task 1 – Personal Developer Portfolio
+---
 
 ## Live Portfolio
 
