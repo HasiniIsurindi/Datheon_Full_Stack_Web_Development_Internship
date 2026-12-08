@@ -16,7 +16,9 @@ This repository contains my completed tasks and project submissions for the Dath
 
 ## Live Portfolio
 
-[View My Portfolio](https://hasini-portfolio-datheon.vercel.app/) https://hasini-portfolio-datheon.vercel.app/
+[View My Portfolio](https://hasini-portfolio-datheon.vercel.app/) 
+
+- https://hasini-portfolio-datheon.vercel.app/
 
 ---
 
