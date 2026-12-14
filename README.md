@@ -92,8 +92,11 @@ Datheon_Full_Stack_Web_Development_Internship/
 │
 └── README.md
 ```
+
 ---
+
 ## Task 3 – WeatherNow (Weather Application)
+
 ---
 
 ### Live WeatherNow
