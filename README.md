@@ -9,7 +9,7 @@
 This repository contains my completed tasks and project submissions for the Datheon Full Stack Web Development Internship.
 
 ## Tasks
-
+---
 ## Task 1 – Personal Developer Portfolio
 ---
 
