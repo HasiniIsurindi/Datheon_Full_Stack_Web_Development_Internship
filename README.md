@@ -44,4 +44,49 @@ Datheon_Full_Stack_Web_Development_Internship/
 └── README.md
 ```
 
+---
+## Task 2 – Dynamic Task Manager (TaskFlow)
+---
+
+- Developed a responsive task management web application.
+- Implemented CRUD operations (Create, Read, Update, Delete).
+- Includes task categories, due dates, search, and filtering.
+- Supports drag-and-drop task reordering.
+- Includes task statistics and productivity tracking.
+- Uses localStorage for persistent task storage.
+- Includes light and dark themes, custom notifications, and a delete confirmation modal.
+
+**Technologies:** HTML5, CSS3, JavaScript (ES6+), DOM Manipulation, localStorage.
+
+**Project Location:** `Task_2/Dynamic-Task-Manager/`
+
+---
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- DOM Manipulation
+- localStorage
+- Git and GitHub
+
+## Repository Structure
+
+```text
+Datheon_Full_Stack_Web_Development_Internship/
+│
+├── Task_1/
+│   └── hasini-portfolio/
+│
+├── Task_2/
+│   └── Dynamic-Task-Manager/
+│       ├── index.html
+│       ├── style.css
+│       ├── script.js
+│       └── README.md
+│
+└── README.md
+```
+
 More completed tasks will be added as separate folders.
