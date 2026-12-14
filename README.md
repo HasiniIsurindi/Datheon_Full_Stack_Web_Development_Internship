@@ -56,8 +56,6 @@ Datheon_Full_Stack_Web_Development_Internship/
 - Uses localStorage for persistent task storage.
 - Includes light and dark themes, custom notifications, and a delete confirmation modal.
 
-**Technologies:** HTML5, CSS3, JavaScript (ES6+), DOM Manipulation, localStorage.
-
 **Project Location:** `Task_2/Dynamic-Task-Manager/`
 
 ---
@@ -66,7 +64,7 @@ Datheon_Full_Stack_Web_Development_Internship/
 
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript (ES6+)
 - DOM Manipulation
 - localStorage
 - Git and GitHub
