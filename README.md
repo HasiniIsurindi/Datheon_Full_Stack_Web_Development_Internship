@@ -92,5 +92,73 @@ Datheon_Full_Stack_Web_Development_Internship/
 │
 └── README.md
 ```
+---
+## Task 3 – WeatherNow (Weather Application)
+---
+
+### Live WeatherNow
+
+[View WeatherNow](https://weather-app-hasini.vercel.app/)
+- https://weather-app-hasini.vercel.app/
+  
+---
+
+- Developed a responsive weather application using the OpenWeatherMap API.
+- Provides real-time weather information based on city searches.
+- Displays a 5-day weather forecast.
+- Shows temperature, humidity, wind speed, and atmospheric pressure.
+- Includes local date and time display.
+- Features dynamic weather backgrounds and a modern glassmorphism interface.
+- Uses Vercel serverless functions for secure API integration.
+- Stores the API key securely using Vercel Environment Variables.
+
+**Project Location:** `Task_3/weather_app/`
+
+### Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- OpenWeatherMap API
+- REST API Integration
+- Vercel Serverless Functions
+- Vercel Deployment
+- Git and GitHub
+
+---
+
+## Repository Structure
+
+```text
+Datheon_Full_Stack_Web_Development_Internship/
+│
+├── Task_1/
+│   └── hasini-portfolio/
+│       ├── index.html
+│       ├── css/
+│       ├── js/
+│       └── README.md
+│
+├── Task_2/
+│   └── Dynamic-Task-Manager/
+│       ├── index.html
+│       ├── style.css
+│       ├── script.js
+│       └── README.md
+│
+├── Task_3/
+│   └── weather_app/
+│       ├── api/
+│       │   └── weather.js
+│       ├── index.html
+│       ├── style.css
+│       ├── script.js
+│       ├── README.md
+│       └── .gitignore
+│
+└── README.md
+```
+
+---
 
 More completed tasks will be added as separate folders.
