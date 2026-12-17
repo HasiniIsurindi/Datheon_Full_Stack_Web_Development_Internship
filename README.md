@@ -98,7 +98,7 @@ Datheon_Full_Stack_Web_Development_Internship/
 ## Task 3 – Weather Application (WeatherNow) 
 ---
 
-### Live WeatherNow
+## Live WeatherNow
 
 [View WeatherNow](https://weather-app-hasini.vercel.app/)
 - https://weather-app-hasini.vercel.app/
@@ -165,10 +165,12 @@ Datheon_Full_Stack_Web_Development_Internship/
 ## Task 4 – E-Commerce Store (ShopEase)
 
 ---
+## Live ShopEase
+
+[View ShopEase](https://shopease-ecommerce-hasini.vercel.app/)
+- https://shopease-ecommerce-hasini.vercel.app/
 
 ### E-Commerce Store
-
-**Project Location:** `Task_4/ecommerce_store/`
 
 - Developed a responsive e-commerce web application using HTML, CSS, and JavaScript.
 - Integrated FakeStoreAPI to dynamically retrieve and display product information.
@@ -179,6 +181,8 @@ Datheon_Full_Stack_Web_Development_Internship/
 - Integrated a simulated checkout process with customer information and payment method selection.
 - Generates order confirmation numbers and stores order records using localStorage.
 - Uses localStorage to preserve shopping cart data between browser sessions.
+
+**Project Location:** `Task_4/ecommerce_store/`
 
 ### Technologies Used
 
