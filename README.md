@@ -160,7 +160,60 @@ Datheon_Full_Stack_Web_Development_Internship/
 │
 └── README.md
 ```
+---
+
+## Task 4 – E-Commerce Store (ShopEase)
 
 ---
 
-More completed tasks will be added as separate folders.
+### E-Commerce Store
+
+**Project Location:** `Task_4/ecommerce_store/`
+
+- Developed a responsive e-commerce web application using HTML, CSS, and JavaScript.
+- Integrated FakeStoreAPI to dynamically retrieve and display product information.
+- Implemented product search and category-based filtering.
+- Designed a responsive product grid using CSS Grid and Flexbox.
+- Implemented shopping cart functionality, including adding, removing, and updating product quantities.
+- Automatically calculates subtotal, tax, shipping fees, and total price.
+- Integrated a simulated checkout process with customer information and payment method selection.
+- Generates order confirmation numbers and stores order records using localStorage.
+- Uses localStorage to preserve shopping cart data between browser sessions.
+
+### Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- FakeStoreAPI
+- REST API Integration
+- DOM Manipulation
+- CSS Grid and Flexbox
+- localStorage
+- Git and GitHub
+
+### Repository Structure
+
+```text
+Datheon_Full_Stack_Web_Development_Internship/
+│
+├── Task_1/
+│   └── hasini-portfolio/
+│
+├── Task_2/
+│   └── Dynamic-Task-Manager/
+│
+├── Task_3/
+│   └── weather_app/
+│
+├── Task_4/
+│   └── ecommerce_store/
+│       ├── index.html
+│       ├── style.css
+│       ├── script.js
+│       └── README.md
+│
+└── README.md
+```
+
+---
