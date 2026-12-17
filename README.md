@@ -169,8 +169,7 @@ Datheon_Full_Stack_Web_Development_Internship/
 
 [View ShopEase](https://shopease-ecommerce-hasini.vercel.app/)
 - https://shopease-ecommerce-hasini.vercel.app/
-
-### E-Commerce Store
+---
 
 - Developed a responsive e-commerce web application using HTML, CSS, and JavaScript.
 - Integrated FakeStoreAPI to dynamically retrieve and display product information.
